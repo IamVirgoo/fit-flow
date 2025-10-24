@@ -1,0 +1,1 @@
+export { useChatPallet } from './useChatPallet.ts'

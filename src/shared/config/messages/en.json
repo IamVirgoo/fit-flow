@@ -1,0 +1,174 @@
+{
+    "meta": {
+        "app_name": "Mosaic",
+        "author": "Omnia",
+        "pages": {
+            "home": {
+                "title": "Home",
+                "description": "Overview of organizations and projects"
+            },
+            "auth": {
+                "title": "Authentication",
+                "description": ""
+            },
+            "organization": {
+                "title": "Organizations",
+                "description": ""
+            },
+            "account_settings": {
+                "title": "Settings",
+                "description": ""
+            },
+            "404": {
+                "title": "Page not found",
+                "description": "",
+                "message": "The page you are looking for does not exist"
+            }
+        },
+        "canvas_tabs": {
+            "back_to_home": "Back to home",
+            "components": "Components",
+            "git": "Git",
+            "i18n": "I18n",
+            "api": "Api",
+            "settings": "Settings"
+        },
+        "settings": {
+            "general": {
+                "tab": "General",
+                "text": "A very cool project description spanning several lines to show that the project is really awesome and definitely needs a long description, as well as to demonstrate how the design adapts to larger texts :)",
+                "dateText": "Creation date",
+                "toRepo": "Go to repository"
+            },
+            "variables": {
+                "tab": "Variables",
+                "header": {
+                    "textHeader": "Backend connection key",
+                    "textMain": "Here you should describe how important it is to connect the backend of the target application and what advantages this gives.",
+                    "inputText": "Enter key"
+                },
+                "main": {
+                    "textHeader": "Base URL for connection",
+                    "textMain": "The base URL is needed so that the target application understands where to send requests during processing.",
+                    "inputText": "Enter URL"
+                }
+            }
+        }
+    },
+    "action": {
+        "open": "Open",
+        "close": "Close",
+        "save": "Save",
+        "cancel": "Cancel",
+        "exit": "Exit",
+        "create": "Create",
+        "edit": "Edit",
+        "creating": "Creating",
+        "editing": "Editing"
+    },
+    "theme": {
+        "title": {
+            "primary": "Primary Color",
+            "color_mode": "Theme",
+            "locale": "Language"
+        },
+        "color": {
+            "red": "Red",
+            "yellow": "Yellow",
+            "green": "Green",
+            "blue": "Blue",
+            "indigo": "Indigo",
+            "pink": "Pink"
+        },
+        "mode": {
+            "light": "Light",
+            "dark": "Dark"
+        },
+        "locale": {
+            "ru": "Русский",
+            "en": "English"
+        }
+    },
+    "auth": {
+        "title": "Login",
+        "description": "Enter your login details",
+        "email": {
+            "label": "Email",
+            "placeholder": "Enter email",
+            "error": {
+                "required": "",
+                "invalid": "Invalid email"
+            }
+        },
+        "password": {
+            "label": "Password",
+            "placeholder": "Enter password",
+            "error": {
+                "required": "Password is required",
+                "invalid": "Must be at least 8 characters long"
+            }
+        },
+        "request_errors": {
+            "invalid": "Invalid email or password"
+        }
+    },
+    "home": {
+        "loading": "Loading...",
+        "empty": {
+            "title": "No organizations",
+            "description": "Organizations will be displayed here",
+            "button": "Create organization"
+        },
+        "organization": {
+            "title": "Organization name",
+            "description": "Description",
+            "updated": "Updated",
+            "members": "members",
+            "repositories": "repositories"
+        },
+        "repository": {
+            "title": "Project name",
+            "description": "Project description",
+            "members": "members",
+            "updated": "Updated",
+            "empty": "No repositories in this organization"
+        },
+        "actions": {
+            "expand": "Expand",
+            "collapse": "Collapse",
+            "view_organization": "View organization",
+            "view_repository": "View repository"
+        },
+        "status": {
+            "loading_organizations": "Loading organizations...",
+            "error_loading": "Error loading data"
+        }
+    },
+    "canvas_panel": {
+        "label": {
+            "screen_name": "Screen name",
+            "symbol_code": "Symbol code"
+        },
+        "placeholder": {
+            "screen_name": "Enter name",
+            "symbol_code": "Enter value"
+        },
+        "resolution": {
+            "title": "Screen resolutions"
+        }
+    },
+    "git": {
+        "sync": "Sync",
+        "message_placeholder": "Enter message",
+        "alert": {
+            "title": "You have any configuration changes",
+            "description": "Send the changes to Git for further synchronization."
+        }
+    },
+    "api": {
+        "inputPlaceholder": "Api search",
+        "breadcrumb": {
+            "methods": "Methods"
+        }
+    }
+}
